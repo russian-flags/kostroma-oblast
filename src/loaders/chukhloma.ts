@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/chukhloma.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг Чухломского муниципального района", options);
+  return createFlagImage(src, "Флаг Чухломского муниципального района", options);
 }
 
 export default createImage;

@@ -6,32 +6,30 @@ ESM-коллекция SVG-флагов городов Костромской о
 
 [Список городов Костромской области](https://ru.wikipedia.org/wiki/Города_Костромской_области) содержит 12 записей. В пакет включено флагов — 12. Посёлки и сёла исключены.
 
-Для части городов указан флаг округа или района. Статус и источники приведены в [реестре](assets/sources.json). Реконструкции могут отличаться от оригиналов в деталях.
+Для части городов указан флаг округа или района. Реконструкции могут отличаться от оригиналов в деталях.
 
 Файлы находятся в `assets/<slug>/index.svg`; при сборке их копии попадают в `dist/flags/<slug>.svg`.
 
 ## Состав коллекции
 
-Данные о муниципальном образовании и ссылки на исходные изображения приведены для каждого флага.
-
-Итоговые флаги хранятся в `assets/<slug>/index.svg`. Ссылки на источники и этапы обработки указаны в [реестре](assets/sources.json).
+Названия городов в таблице превью ведут к источникам флагов. Подписи для атрибута `alt` хранятся в поле `flagAlt` в [`src/settlements.ts`](./src/settlements.ts).
 
 ## Превью
 
 | Город | Флаг | slug |
 | --- | --- | --- |
-| Буй | <img src="./assets/buy/index.svg" width="120" alt="Буй"> | `buy` |
-| Волгореченск | <img src="./assets/volgorechensk/index.svg" width="120" alt="Волгореченск"> | `volgorechensk` |
-| Галич | <img src="./assets/galich/index.svg" width="120" alt="Галич"> | `galich` |
-| Кологрив | <img src="./assets/kologriv/index.svg" width="120" alt="Кологрив"> | `kologriv` |
-| Кострома | <img src="./assets/kostroma/index.svg" width="120" alt="Кострома"> | `kostroma` |
-| Макарьев | <img src="./assets/makarev/index.svg" width="120" alt="Макарьев"> | `makarev` |
-| Мантурово | <img src="./assets/manturovo/index.svg" width="120" alt="Мантурово"> | `manturovo` |
-| Нерехта | <img src="./assets/nerekhta/index.svg" width="120" alt="Нерехта"> | `nerekhta` |
-| Нея | <img src="./assets/neya/index.svg" width="120" alt="Нея"> | `neya` |
-| Солигалич | <img src="./assets/soligalich/index.svg" width="120" alt="Солигалич"> | `soligalich` |
-| Чухлома | <img src="./assets/chukhloma/index.svg" width="120" alt="Чухлома"> | `chukhloma` |
-| Шарья | <img src="./assets/sharya/index.svg" width="120" alt="Шарья"> | `sharya` |
+| [Буй](<https://commons.wikimedia.org/wiki/File:Flag_of_Buy_(Kostroma_oblast).svg>) | <img src="./assets/buy/index.svg" width="120" alt="Буй"> | `buy` |
+| [Волгореченск](<https://commons.wikimedia.org/wiki/File:Flag_of_Volgorechensk_(Kostroma_oblast).svg>) | <img src="./assets/volgorechensk/index.svg" width="120" alt="Волгореченск"> | `volgorechensk` |
+| [Галич](<https://commons.wikimedia.org/wiki/File:Flag_of_Galich_(Kostroma_oblast).png>) | <img src="./assets/galich/index.svg" width="120" alt="Галич"> | `galich` |
+| [Кологрив](<https://commons.wikimedia.org/wiki/File:Flag_of_Kologriv_rayon_(Kostroma_oblast).png>) | <img src="./assets/kologriv/index.svg" width="120" alt="Кологрив"> | `kologriv` |
+| [Кострома](<https://commons.wikimedia.org/wiki/File:Flag_of_Kostroma_(Kostroma_Oblast).svg>) | <img src="./assets/kostroma/index.svg" width="120" alt="Кострома"> | `kostroma` |
+| [Макарьев](<https://commons.wikimedia.org/wiki/File:Flag_of_Makariev_(Kostroma_oblast).png>) | <img src="./assets/makarev/index.svg" width="120" alt="Макарьев"> | `makarev` |
+| [Мантурово](<https://commons.wikimedia.org/wiki/File:Flag_of_Manturovo_(Kostroma_oblast).png>) | <img src="./assets/manturovo/index.svg" width="120" alt="Мантурово"> | `manturovo` |
+| [Нерехта](<https://commons.wikimedia.org/wiki/File:Flag_of_Nerekhta_(Kostroma_oblast).png>) | <img src="./assets/nerekhta/index.svg" width="120" alt="Нерехта"> | `nerekhta` |
+| [Нея](<https://commons.wikimedia.org/wiki/File:Flag_of_Neya_(Kostroma_oblast).png>) | <img src="./assets/neya/index.svg" width="120" alt="Нея"> | `neya` |
+| [Солигалич](<https://commons.wikimedia.org/wiki/File:Flag_of_Soligalich_rayon_(Kostroma_oblast).png>) | <img src="./assets/soligalich/index.svg" width="120" alt="Солигалич"> | `soligalich` |
+| [Чухлома](<https://commons.wikimedia.org/wiki/File:Flag_of_Chukhloma_(Kostroma_oblast).png>) | <img src="./assets/chukhloma/index.svg" width="120" alt="Чухлома"> | `chukhloma` |
+| [Шарья](<https://commons.wikimedia.org/wiki/File:Flag_of_Sharya_(Kostroma_oblast).png>) | <img src="./assets/sharya/index.svg" width="120" alt="Шарья"> | `sharya` |
 
 ## Возможности
 
@@ -66,6 +64,7 @@ console.log(settlements[0]);
 //   "code": "BUY",
 //   "nameRu": "Буй",
 //   "nameEn": "Buy",
+//   "flagAlt": "Флаг городского округа город Буй",
 //   "aliases": []
 // }
 
@@ -159,7 +158,7 @@ button.addEventListener("pointerenter", () => {
 
 | Экспорт | Описание |
 | --- | --- |
-| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, aliases }`. |
+| `settlements` | Массив метаданных `{ slug, code, nameRu, nameEn, flagAlt, aliases }`. |
 | `settlementSlugs` | Массив всех доступных slug. |
 | `normalizeSettlementInput(input)` | Нормализует пользовательский ввод перед поиском. |
 | `resolveSettlementSlug(input)` | Возвращает slug по slug, коду, названию или alias. |

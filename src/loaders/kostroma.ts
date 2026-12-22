@@ -4,7 +4,7 @@ import { createFlagImage } from "../image.js";
 export const src = new URL("../flags/kostroma.svg", import.meta.url).href;
 
 export function createImage(options?: FlagImageOptions): HTMLImageElement {
-  return createFlagImage(src, "Флаг: Флаг муниципального образования города Костромы", options);
+  return createFlagImage(src, "Флаг муниципального образования города Костромы", options);
 }
 
 export default createImage;

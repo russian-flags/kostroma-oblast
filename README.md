@@ -16,20 +16,20 @@ ESM-коллекция SVG-флагов городов Костромской о
 
 ## Превью
 
-| Город | Флаг | slug |
-| --- | --- | --- |
-| [Буй](<https://commons.wikimedia.org/wiki/File:Flag_of_Buy_(Kostroma_oblast).svg>) | <img src="./assets/buy/index.svg" width="120" alt="Буй"> | `buy` |
-| [Волгореченск](<https://commons.wikimedia.org/wiki/File:Flag_of_Volgorechensk_(Kostroma_oblast).svg>) | <img src="./assets/volgorechensk/index.svg" width="120" alt="Волгореченск"> | `volgorechensk` |
-| [Галич](<https://commons.wikimedia.org/wiki/File:Flag_of_Galich_(Kostroma_oblast).png>) | <img src="./assets/galich/index.svg" width="120" alt="Галич"> | `galich` |
-| [Кологрив](<https://commons.wikimedia.org/wiki/File:Flag_of_Kologriv_rayon_(Kostroma_oblast).png>) | <img src="./assets/kologriv/index.svg" width="120" alt="Кологрив"> | `kologriv` |
-| [Кострома](<https://commons.wikimedia.org/wiki/File:Flag_of_Kostroma_(Kostroma_Oblast).svg>) | <img src="./assets/kostroma/index.svg" width="120" alt="Кострома"> | `kostroma` |
-| [Макарьев](<https://commons.wikimedia.org/wiki/File:Flag_of_Makariev_(Kostroma_oblast).png>) | <img src="./assets/makarev/index.svg" width="120" alt="Макарьев"> | `makarev` |
-| [Мантурово](<https://commons.wikimedia.org/wiki/File:Flag_of_Manturovo_(Kostroma_oblast).png>) | <img src="./assets/manturovo/index.svg" width="120" alt="Мантурово"> | `manturovo` |
-| [Нерехта](<https://commons.wikimedia.org/wiki/File:Flag_of_Nerekhta_(Kostroma_oblast).png>) | <img src="./assets/nerekhta/index.svg" width="120" alt="Нерехта"> | `nerekhta` |
-| [Нея](<https://commons.wikimedia.org/wiki/File:Flag_of_Neya_(Kostroma_oblast).png>) | <img src="./assets/neya/index.svg" width="120" alt="Нея"> | `neya` |
-| [Солигалич](<https://commons.wikimedia.org/wiki/File:Flag_of_Soligalich_rayon_(Kostroma_oblast).png>) | <img src="./assets/soligalich/index.svg" width="120" alt="Солигалич"> | `soligalich` |
-| [Чухлома](<https://commons.wikimedia.org/wiki/File:Flag_of_Chukhloma_(Kostroma_oblast).png>) | <img src="./assets/chukhloma/index.svg" width="120" alt="Чухлома"> | `chukhloma` |
-| [Шарья](<https://commons.wikimedia.org/wiki/File:Flag_of_Sharya_(Kostroma_oblast).png>) | <img src="./assets/sharya/index.svg" width="120" alt="Шарья"> | `sharya` |
+| Город | Флаг | Размер | slug |
+| --- | --- | ---: | --- |
+| [Буй](<https://commons.wikimedia.org/wiki/File:Flag_of_Buy_(Kostroma_oblast).svg>) | <img src="./assets/buy/index.svg" width="120" alt="Буй"> | 10,02 Кбайт | `buy` |
+| [Волгореченск](<https://commons.wikimedia.org/wiki/File:Flag_of_Volgorechensk_(Kostroma_oblast).svg>) | <img src="./assets/volgorechensk/index.svg" width="120" alt="Волгореченск"> | 1,11 Кбайт | `volgorechensk` |
+| [Галич](<https://commons.wikimedia.org/wiki/File:Flag_of_Galich_(Kostroma_oblast).png>) | <img src="./assets/galich/index.svg" width="120" alt="Галич"> | 3,00 Кбайт | `galich` |
+| [Кологрив](<https://commons.wikimedia.org/wiki/File:Flag_of_Kologriv_rayon_(Kostroma_oblast).png>) | <img src="./assets/kologriv/index.svg" width="120" alt="Кологрив"> | 2,42 Кбайт | `kologriv` |
+| [Кострома](<https://commons.wikimedia.org/wiki/File:Flag_of_Kostroma_(Kostroma_Oblast).svg>) | <img src="./assets/kostroma/index.svg" width="120" alt="Кострома"> | 45,53 Кбайт | `kostroma` |
+| [Макарьев](<https://commons.wikimedia.org/wiki/File:Flag_of_Makariev_(Kostroma_oblast).png>) | <img src="./assets/makarev/index.svg" width="120" alt="Макарьев"> | 951 байт | `makarev` |
+| [Мантурово](<https://commons.wikimedia.org/wiki/File:Flag_of_Manturovo_(Kostroma_oblast).png>) | <img src="./assets/manturovo/index.svg" width="120" alt="Мантурово"> | 9,07 Кбайт | `manturovo` |
+| [Нерехта](<https://commons.wikimedia.org/wiki/File:Flag_of_Nerekhta_(Kostroma_oblast).png>) | <img src="./assets/nerekhta/index.svg" width="120" alt="Нерехта"> | 941 байт | `nerekhta` |
+| [Нея](<https://commons.wikimedia.org/wiki/File:Flag_of_Neya_(Kostroma_oblast).png>) | <img src="./assets/neya/index.svg" width="120" alt="Нея"> | 2,11 Кбайт | `neya` |
+| [Солигалич](<https://commons.wikimedia.org/wiki/File:Flag_of_Soligalich_rayon_(Kostroma_oblast).png>) | <img src="./assets/soligalich/index.svg" width="120" alt="Солигалич"> | 2,73 Кбайт | `soligalich` |
+| [Чухлома](<https://commons.wikimedia.org/wiki/File:Flag_of_Chukhloma_(Kostroma_oblast).png>) | <img src="./assets/chukhloma/index.svg" width="120" alt="Чухлома"> | 587 байт | `chukhloma` |
+| [Шарья](<https://commons.wikimedia.org/wiki/File:Flag_of_Sharya_(Kostroma_oblast).png>) | <img src="./assets/sharya/index.svg" width="120" alt="Шарья"> | 1,09 Кбайт | `sharya` |
 
 ## Возможности
 
